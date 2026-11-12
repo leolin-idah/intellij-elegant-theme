@@ -13,6 +13,8 @@
     <option name="DELETED_LINES_COLOR" value="A39B85" />
     <option name="DIFF_SEPARATORS_BACKGROUND" value="E3DAC2" />
     <option name="DOCUMENTATION_COLOR" value="F6F0DF" />
+    <option name="DOC_COMMENT_GUIDE" value="98A68C" />
+    <option name="DOC_COMMENT_LINK" value="3D6A78" />
     <option name="ERROR_HINT" value="F2DCD3" />
     <option name="FILESTATUS_ADDED" value="4E7040" />
     <option name="FILESTATUS_COPIED" value="4E7040" />
@@ -259,26 +261,23 @@
     </option>
     <option name="DEFAULT_DOC_COMMENT">
       <value>
-        <option name="FOREGROUND" value="8f8873" />
-        <option name="FONT_TYPE" value="2" />
+        <option name="FOREGROUND" value="526548" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG">
       <value>
-        <option name="FOREGROUND" value="96781c" />
-        <option name="EFFECT_COLOR" value="96781c" />
-        <option name="EFFECT_TYPE" value="1" />
+        <option name="FOREGROUND" value="3e4b34" />
+        <option name="FONT_TYPE" value="1" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
       <value>
-        <option name="FOREGROUND" value="6b675e" />
-        <option name="FONT_TYPE" value="2" />
+        <option name="FOREGROUND" value="3d6a78" />
       </value>
     </option>
     <option name="DEFAULT_DOC_MARKUP">
       <value>
-        <option name="FOREGROUND" value="2e7093" />
+        <option name="FOREGROUND" value="8f8873" />
       </value>
     </option>
     <option name="DEFAULT_DOT">
@@ -498,7 +497,7 @@
     </option>
     <option name="GO_COMMENT_REFERENCE">
       <value>
-        <option name="FOREGROUND" value="6b675e" />
+        <option name="FOREGROUND" value="3d6a78" />
       </value>
     </option>
     <option name="GO_EXPORTED_FUNCTION">
@@ -574,7 +573,7 @@
     </option>
     <option name="HTML_ATTRIBUTE_NAME">
       <value>
-        <option name="FOREGROUND" value="6b675e" />
+        <option name="FOREGROUND" value="3b3a36" />
       </value>
     </option>
     <option name="HYPERLINK_ATTRIBUTES">
@@ -669,6 +668,24 @@
     <option name="List/map to object conversion">
       <value>
         <option name="FOREGROUND" value="2e7093" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_BLOCK">
+      <value>
+        <option name="FOREGROUND" value="3b3a36" />
+        <option name="BACKGROUND" value="efe9d6" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_FENCE">
+      <value>
+        <option name="FOREGROUND" value="3b3a36" />
+        <option name="BACKGROUND" value="efe9d6" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_SPAN">
+      <value>
+        <option name="FOREGROUND" value="3b3a36" />
+        <option name="BACKGROUND" value="e8e0cb" />
       </value>
     </option>
     <option name="MATCHED_BRACE_ATTRIBUTES">
@@ -800,7 +817,7 @@
     </option>
     <option name="XML_ATTRIBUTE_NAME">
       <value>
-        <option name="FOREGROUND" value="6b675e" />
+        <option name="FOREGROUND" value="3b3a36" />
       </value>
     </option>
     <option name="XML_CUSTOM_TAG_NAME">
@@ -869,7 +886,7 @@
     </option>
     <option name="org.rust.DOC_CODE">
       <value>
-        <option name="FOREGROUND" value="6b675e" />
+        <option name="FOREGROUND" value="3b3a36" />
       </value>
     </option>
     <option name="org.rust.DOC_EMPHASIS">
